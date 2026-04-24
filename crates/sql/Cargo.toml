@@ -1,0 +1,21 @@
+[package]
+name = "qengine_sql"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+qengine_core = { path = "../core" }
+qengine_datafusion = { path = "../datafusion" }
+arrow.workspace = true
+datafusion.workspace = true
+datafusion-common.workspace = true
+datafusion-expr.workspace = true
+sqlparser.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
