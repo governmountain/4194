@@ -1,0 +1,29 @@
+[package]
+name = "qengine_python"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+name = "qengine"
+crate-type = ["cdylib"]
+
+[dependencies]
+qengine_core = { path = "../core" }
+qengine_datafusion = { path = "../datafusion" }
+qengine_sql = { path = "../sql" }
+arrow.workspace = true
+datafusion.workspace = true
+datafusion-common.workspace = true
+datafusion-expr.workspace = true
+pyo3.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+num_cpus = "1.16"
