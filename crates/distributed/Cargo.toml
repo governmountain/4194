@@ -1,0 +1,28 @@
+[package]
+name = "qengine_distributed"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+qengine_core = { path = "../core" }
+qengine_datafusion = { path = "../datafusion" }
+arrow.workspace = true
+datafusion.workspace = true
+datafusion-common.workspace = true
+datafusion-expr.workspace = true
+tokio.workspace = true
+futures.workspace = true
+async-trait.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+bytes.workspace = true
+parking_lot.workspace = true
+tonic = { version = "0.11", features = ["transport"] }
+prost = "0.12"
+tonic-reflection = { version = "0.11", default_features = false }

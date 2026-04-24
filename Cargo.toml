@@ -1,0 +1,41 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/datafusion",
+    "crates/sql",
+    "crates/python",
+    "crates/iceberg",
+    "crates/distributed",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Distributed Query Engine Team"]
+license = "MIT"
+
+[workspace.dependencies]
+arrow = { version = "52.0", features = ["prettyprint"] }
+arrow-schema = "52.0"
+datafusion = { version = "38.0", features = ["pyarrow"] }
+datafusion-common = "38.0"
+datafusion-expr = "38.0"
+datafusion-physical-expr = "38.0"
+datafusion-optimizer = "38.0"
+sqlparser = "0.47"
+pyo3 = { version = "0.21", features = ["extension-module"] }
+tokio = { version = "1.35", features = ["full"] }
+futures = "0.3"
+async-trait = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+uuid = { version = "1.6", features = ["v4"] }
+bytes = "1.5"
+parking_lot = "0.12"
+hashbrown = "0.14"
+itertools = "0.12"
